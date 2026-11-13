@@ -85,6 +85,13 @@ python app.py
 
 **Note:** The current script expects `dummy_resume.txt` and `dummy_jd.txt` in the working directory, whereas the committed sample files are in `DATA/books/`. Update the paths in `app.py` before running it.
 
+## Keyboard Shortcuts
+
+CLI script — standard terminal shortcuts:
+- `Ctrl+C` — Interrupt
+- `↑` / `↓` — Command history
+- `Ctrl+L` — Clear screen
+
 ## Current Limitations
 
 - No PDF or DOCX resume upload.
@@ -107,6 +114,37 @@ python app.py
 
 This project explores local LLM inference, prompt construction, LangChain model integration, and the early stages of document-processing workflows.
 
+## Contributor Assessment
+
+**Would a new contributor understand this project today?**
+
+**Mostly.** The README is thorough with setup, limitations, and improvements.
+
+**Strengths:**
+- Clear tech stack and architecture overview
+- Step-by-step setup with Ollama commands
+- Honest about path issue (DATA/books vs working dir)
+- Specific, actionable improvement list
+
+**Gaps for contributors:**
+- No `CONTRIBUTING.md` or contribution guidelines
+- No issue templates
+- No `.env.example` (though config is minimal)
+- `requirement.txt` vs `requirements.txt` naming inconsistency
+- Path bug in `app.py` not fixed — contributor must edit code to run
+- No tests or test instructions
+- RAG modules (`doc_rag.py`, `rag_followup.py`) not documented
+
+**Recommended first steps for a new contributor:**
+1. Fix the path issue in `app.py` (use `DATA/books/` paths or add CLI args)
+2. Add `CONTRIBUTING.md` with code style, PR process
+3. Rename `requirement.txt` → `requirements.txt`
+4. Add `.env.example` for future config (Ollama host, model name)
+5. Add `pytest` tests for prompt construction and parsing
+6. Document the RAG modules or remove if unused
+
 ## Status
 
 Experimental prototype. Not intended for production recruitment decisions.
+
+**Author:** [Ikraama Sayed](https://github.com/ikraamasayed)
